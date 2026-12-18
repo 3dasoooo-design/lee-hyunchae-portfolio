@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About | 이현채 · 실내건축학과 2026 ARCHIVE</title>
+  <meta name="description" content="실내건축학과 이현채 소개, 작업 철학, 경력 타임라인 및 연락처" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+KR:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/projects-data.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body data-page="about">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="index.html">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span data-site-brand>이현채 · HYUNCHAE LEE</span>
+        <span class="brand-sub" data-site-major>실내건축학과</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="주 메뉴">
+        <a class="nav-link" href="index.html" data-nav="home">Index</a>
+        <a class="nav-link" href="projects.html" data-nav="projects">Projects</a>
+        <a class="nav-link" href="about.html" data-nav="about">About</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" data-theme-toggle>DARK</button>
+        <button type="button" class="icon-btn menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-drawer">MENU</button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mobile-drawer" id="mobile-drawer" aria-label="모바일 메뉴">
+    <a class="nav-link" href="index.html" data-nav="home">Index</a>
+    <a class="nav-link" href="projects.html" data-nav="projects">Projects</a>
+    <a class="nav-link" href="about.html" data-nav="about">About</a>
+  </nav>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">ABOUT &amp; PRACTICE</p>
+            <h1 class="section-title"><span data-site-brand>이현채 · HYUNCHAE LEE</span> 소개</h1>
+          </div>
+          <span class="tag tag-accent" data-site-major>실내건축학과</span>
+        </div>
+
+        <div class="about-grid">
+          <div>
+            <h2 style="font-size:clamp(1.4rem, 2.4vw, 2rem); line-height:1.35; margin-bottom:20px;">
+              빛의 결을 읽고 재료의 물성으로<br />사람이 머무는 공간을 설계합니다.
+            </h2>
+            <p style="color:var(--ink-muted); line-height:1.8; margin-bottom:18px;">
+              안녕하세요. <strong data-site-major style="color:var(--ink);">실내건축학과</strong>에서 공간을 공부하고 설계하는 <strong>이현채</strong>입니다. 주거·상업·전시 공간과 리노베이션, 가구 디테일 등 다양한 스케일의 작업을 진행하고 있습니다.
+            </p>
+            <p style="color:var(--ink-muted); line-height:1.8; margin-bottom:36px;">
+              이 아카이브는 최종 투시도뿐만 아니라 대지 분석, 동선 다이어그램, 재료 스터디, 실시 디테일까지 공간이 완성되는 전 과정을 체계적으로 기록하기 위해 제작되었습니다.
+            </p>
+
+            <p class="eyebrow">DESIGN TOOLS &amp; SKILLS</p>
+            <div style="display:flex; flex-wrap:wrap; gap:8px; margin-bottom:44px;">
+              <span class="tag">AutoCAD</span>
+              <span class="tag">Rhino 3D &amp; Grasshopper</span>
+              <span class="tag">SketchUp</span>
+              <span class="tag">V-Ray &amp; Enscape</span>
+              <span class="tag">Revit (BIM)</span>
+              <span class="tag">Adobe Creative Suite</span>
+              <span class="tag">Physical Modeling</span>
+            </div>
+
+            <p class="eyebrow">TIMELINE</p>
+            <div class="timeline-list" id="about-timeline"></div>
+          </div>
+
+          <aside class="contact-box" id="contact">
+            <p class="eyebrow">GET IN TOUCH</p>
+            <h2 style="font-size:1.45rem; margin-bottom:10px;">Contact &amp; Inquiry</h2>
+            <p style="color:var(--ink-muted); font-size:0.94rem; margin-bottom:20px;">
+              프로젝트 의뢰, 협업 제안 또는 아카이브에 대한 피드백을 편하게 남겨주세요.
+            </p>
+
+            <div style="display:flex; align-items:center; justify-content:space-between; gap:10px; padding:12px 14px; border:1px solid var(--border); border-radius:var(--radius-sm); margin-bottom:24px; background:var(--bg);">
+              <a class="mono" style="font-size:0.84rem;" href="mailto:hello@archive2026.studio" data-site-email>hello@archive2026.studio</a>
+              <button type="button" class="icon-btn" id="copy-email-btn">COPY</button>
+            </div>
+
+            <form id="contact-form" novalidate>
+              <div class="form-field">
+                <label class="form-label" for="contact-name">NAME</label>
+                <input class="form-control" id="contact-name" name="name" type="text" placeholder="이름 또는 소속" required />
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="contact-email">EMAIL</label>
+                <input class="form-control" id="contact-email" name="email" type="email" placeholder="name@example.com" required />
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="contact-message">MESSAGE</label>
+                <textarea class="form-control" id="contact-message" name="message" placeholder="문의하실 내용을 입력해 주세요." required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary" style="width:100%;">메시지 보내기 →</button>
+            </form>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        © <span data-site-year>2026</span> <strong data-site-brand>이현채 · HYUNCHAE LEE</strong> · <span data-site-major>실내건축학과</span>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Index</a>
+        <a href="projects.html">Projects</a>
+        <a href="about.html">About</a>
+        <a href="mailto:hello@archive2026.studio" data-site-email>hello@archive2026.studio</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

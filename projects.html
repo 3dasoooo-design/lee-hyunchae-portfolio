@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects | 이현채 · 실내건축학과 2026 ARCHIVE</title>
+  <meta name="description" content="실내건축학과 이현채의 공간 프로젝트 목록, 카테고리 필터 및 검색" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+KR:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/projects-data.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body data-page="projects">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="index.html">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span data-site-brand>이현채 · HYUNCHAE LEE</span>
+        <span class="brand-sub" data-site-major>실내건축학과</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="주 메뉴">
+        <a class="nav-link" href="index.html" data-nav="home">Index</a>
+        <a class="nav-link" href="projects.html" data-nav="projects">Projects</a>
+        <a class="nav-link" href="about.html" data-nav="about">About</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" data-theme-toggle>DARK</button>
+        <button type="button" class="icon-btn menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-drawer">MENU</button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mobile-drawer" id="mobile-drawer" aria-label="모바일 메뉴">
+    <a class="nav-link" href="index.html" data-nav="home">Index</a>
+    <a class="nav-link" href="projects.html" data-nav="projects">Projects</a>
+    <a class="nav-link" href="about.html" data-nav="about">About</a>
+  </nav>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">ARCHIVE CATALOG</p>
+            <h1 class="section-title">전체 프로젝트</h1>
+          </div>
+          <p class="mono" id="projects-result-count" style="font-size:0.84rem; color:var(--ink-muted);">
+            Loading archive...
+          </p>
+        </div>
+
+        <div class="controls-bar" aria-label="프로젝트 필터 및 검색">
+          <div class="filter-pills" role="group" aria-label="카테고리 필터">
+            <button type="button" class="filter-btn is-active" data-filter="all">All</button>
+            <button type="button" class="filter-btn" data-filter="exhibition">Exhibition / Cultural</button>
+            <button type="button" class="filter-btn" data-filter="commercial">Commercial / Hospitality</button>
+            <button type="button" class="filter-btn" data-filter="residential">Residential / Living</button>
+            <button type="button" class="filter-btn" data-filter="research">Research / Detail</button>
+          </div>
+
+          <div class="controls-right">
+            <label for="project-search" class="sr-only">프로젝트 검색</label>
+            <input
+              id="project-search"
+              class="search-input"
+              type="search"
+              placeholder="키워드, 툴, 제목 검색..."
+              autocomplete="off"
+            />
+
+            <label for="project-sort" class="sr-only">정렬 기준</label>
+            <select id="project-sort" class="select-input">
+              <option value="number">아카이브 순 (01 →)</option>
+              <option value="newest">최신 연도 순</option>
+            </select>
+
+            <div class="view-toggle" role="group" aria-label="보기 방식 전환">
+              <button type="button" class="view-btn is-active" data-view-mode="grid">GRID</button>
+              <button type="button" class="view-btn" data-view-mode="list">LIST</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="projects-archive-container" class="projects-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        © <span data-site-year>2026</span> <strong data-site-brand>이현채 · HYUNCHAE LEE</strong> · <span data-site-major>실내건축학과</span>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Index</a>
+        <a href="projects.html">Projects</a>
+        <a href="about.html">About</a>
+        <a href="mailto:hello@archive2026.studio" data-site-email>hello@archive2026.studio</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
